@@ -1,0 +1,1 @@
+# Welcome the the wiki for Team 3637's Scouting App
