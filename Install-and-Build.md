@@ -1,5 +1,4 @@
-## How to install
-#### With Docker Compose
+#### Install With Docker Compose
  - Install [Docker](https://docs.docker.com/engine/installation/)
  - Install [Docker Compose](https://docs.docker.com/compose/install/)
  - Clone the repo `git clone https://github.com/FRC-3637-Daleks/ScoutingApp` and cd into it
@@ -13,7 +12,7 @@
  - Move the `ScoutingApp` directory to `/opt/ScoutingApp`
  - Copy `scoutingapp.sh` to `/etc/init.d/scoutingapp`
  
-#### With Docker wo Compose
+#### Install with Docker wo Compose
  - Install [Docker](https://docs.docker.com/engine/installation/)
  - Create a volume to store persistent data `docker volume create --name scoutingapp`
  - Create a network for them `docker network create --driver bridge scoutingapp`
@@ -21,7 +20,7 @@
  - Run the image `docker run -it -p 80:80 --net=scoutingapp team3637/scoutingapp`
  - Note swap `-it` for `-d` to run detached
  
-#### Without Docker
+#### Install Without Docker
 ##### Install Required Software
 - Install [Apache Tomcat](https://tomcat.apache.org/download-80.cgi)
 - Install [MySQL Community Server](https://dev.mysql.com/downloads/mysql/)
@@ -43,8 +42,8 @@
 - All done!
  
 ## Build
-#### Build the Scouting App with <a href="https://ant.apache.org/">Apache Ant</a>
- - Install <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html">JDK 8</a>
+#### Build the Scouting App with [Apache Ant](https://ant.apache.org)
+ - Install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
  - Clone the repo `git clone https://github.com/FRC-3637-Daleks/ScoutingApp`
  - Cd into the directory `cd ScoutingApp`
  - Run ant `ant`
