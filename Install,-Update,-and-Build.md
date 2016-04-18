@@ -31,6 +31,7 @@
  
 #### Install Without Docker
 ##### Install Required Software
+- Install [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
 - Install [Apache Tomcat](https://tomcat.apache.org/download-80.cgi)
 - Install [MySQL Community Server](https://dev.mysql.com/downloads/mysql/)
 
