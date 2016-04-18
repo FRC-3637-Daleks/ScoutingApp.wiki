@@ -41,7 +41,7 @@
 - Start tomcat
 - All done!
  
-## Build
+### Build
 #### Build the Scouting App with [Apache Ant](https://ant.apache.org)
  - Install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
  - Clone the repo `git clone https://github.com/FRC-3637-Daleks/ScoutingApp`
