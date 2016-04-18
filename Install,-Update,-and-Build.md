@@ -2,7 +2,8 @@
  - Install [Docker](https://docs.docker.com/engine/installation/)
  - Install [Docker Compose](https://docs.docker.com/compose/install/)
  - Clone the repo `git clone https://github.com/FRC-3637-Daleks/ScoutingApp` and cd into it
- - Run the app `docker-compose up`
+ - Run the app `docker-compose up` or `docker-compose up -d` to run it detached
+ - Note: Sometimes the app does not start correctly the first time after a fresh install so start it with `docker-compose up`, kill it with Ctrl-C, run `docker-compose down`, then `docker-compose up` again
  
 ##### Install systemd service
  - Move the `ScoutingApp` directory to `/opt/ScoutingApp`
@@ -11,7 +12,15 @@
 ##### Install system V service
  - Move the `ScoutingApp` directory to `/opt/ScoutingApp`
  - Copy `scoutingapp.sh` to `/etc/init.d/scoutingapp`
- 
+
+#### Update
+ - cd into the Scouting App directory `cd /opt/ScoutingApp`
+ - Pull the lastes chnages `git pull`
+ - Pull the latest docker images `docker-compose pull`
+ - Stop the service `systemctl stop scoutingapp.service` or `service scoutingapp stop`
+ - Delete old containers `docker-compose down`
+ - Restart server `systemctl start scoutingapp.service` or `service scoutingapp start`
+
 #### Install with Docker wo Compose
  - Install [Docker](https://docs.docker.com/engine/installation/)
  - Create a volume to store persistent data `docker volume create --name scoutingapp`
