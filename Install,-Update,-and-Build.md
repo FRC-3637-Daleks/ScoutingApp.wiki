@@ -21,7 +21,7 @@
  - Delete old containers `docker-compose down`
  - Restart server `systemctl start scoutingapp.service` or `service scoutingapp start`
 
-#### Install with Docker wo Compose
+#### Install with Docker w/o Compose
  - Install [Docker](https://docs.docker.com/engine/installation/)
  - Create a volume to store persistent data `docker volume create --name scoutingapp`
  - Create a network for them `docker network create --driver bridge scoutingapp`
