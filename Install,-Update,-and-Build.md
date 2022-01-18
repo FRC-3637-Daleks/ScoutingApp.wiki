@@ -7,7 +7,7 @@
  
 ##### Install systemd service
  - Move the `ScoutingApp` directory to `/opt/ScoutingApp`
- - Copy `scoutingapp.server` to `/usr/lib/systemd/system/scoutingapp.service`
+ - Copy `scoutingapp.server` (`scoutingapp.service`) to `/usr/lib/systemd/system/scoutingapp.service`
  
 ##### Install system V service
  - Move the `ScoutingApp` directory to `/opt/ScoutingApp`
