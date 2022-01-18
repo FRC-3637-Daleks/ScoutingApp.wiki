@@ -5,11 +5,11 @@
  - Run the app `docker-compose up` or `docker-compose up -d` to run it detached
  - Note: Sometimes the app does not start correctly the first time after a fresh install so start it with `docker-compose up`, kill it with Ctrl-C, run `docker-compose down`, then `docker-compose up` again
  
-##### Install systemd service
+##### Install systemd service (linux)
  - Move the `ScoutingApp` directory to `/opt/ScoutingApp`
- - Copy `scoutingapp.server` (`scoutingapp.service`) to `/usr/lib/systemd/system/scoutingapp.service`
+ - Copy `scoutingapp.service` to `/usr/lib/systemd/system/scoutingapp.service`
  
-##### Install system V service
+##### Install system V service (Unix)
  - Move the `ScoutingApp` directory to `/opt/ScoutingApp`
  - Copy `scoutingapp.sh` to `/etc/init.d/scoutingapp`
 
